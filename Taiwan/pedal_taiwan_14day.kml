@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Pedal Taiwan 14-Day Tour: Kenting to Taipei</name>
+    <description>Plausible riding routes for each day of the Pedal Taiwan 14-day Discover Taiwan tour. Routes are approximated from stage descriptions, known waypoints, and Taiwan highway geography. Verify against local maps before riding.</description>
+
+    <!-- Styles -->
+    <Style id="rideDay">
+      <LineStyle><color>ff0000cc</color><width>3</width></LineStyle>
+      <PolyStyle><fill>0</fill></PolyStyle>
+    </Style>
+    <Style id="transferDay">
+      <LineStyle><color>ff888888</color><width>2</width></LineStyle>
+      <PolyStyle><fill>0</fill></PolyStyle>
+    </Style>
+    <Style id="restDay">
+      <LineStyle><color>ff00aa44</color><width>2</width></LineStyle>
+      <PolyStyle><fill>0</fill></PolyStyle>
+    </Style>
+    <Style id="startPin">
+      <IconStyle><color>ff0000ff</color><scale>1.2</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="endPin">
+      <IconStyle><color>ff0000ff</color><scale>1.2</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+    <Style id="waypointPin">
+      <IconStyle><scale>0.9</scale>
+        <Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-circle.png</href></Icon>
+      </IconStyle>
+    </Style>
+
+    <!-- ==================== WAYPOINTS ==================== -->
+    <Folder>
+      <name>Key Waypoints</name>
+
+      <Placemark><name>Taipei (Start / Finish)</name><styleUrl>#startPin</styleUrl>
+        <Point><coordinates>121.5654,25.0330,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Maokong Teahouse</name><styleUrl>#waypointPin</styleUrl>
+        <description>Climb destination Day 2 — Taipei's famous hillside tea district</description>
+        <Point><coordinates>121.5873,24.9694,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Kenting (Tour Start km 0)</name><styleUrl>#startPin</styleUrl>
+        <description>Day 4 start — southernmost tip of Taiwan</description>
+        <Point><coordinates>120.8018,21.9487,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Dulan</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 4 lunch stop</description>
+        <Point><coordinates>121.1753,22.7512,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Zhiben Hot Springs</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 4 overnight</description>
+        <Point><coordinates>121.0203,22.6917,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Duoliang Station (abandoned)</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 5 coffee stop — spectacular ocean views</description>
+        <Point><coordinates>121.1812,22.8063,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Taitung City</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 5 lunch</description>
+        <Point><coordinates>121.1131,22.7583,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Jialulan Cultural Park</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 5 — Aboriginal art installations</description>
+        <Point><coordinates>121.1750,22.8250,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Chenggong</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 5 overnight — swordfish sashimi town</description>
+        <Point><coordinates>121.3683,23.1017,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Sanxiantai Dragon Bridge</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 6 — iconic dragon bridge to Island of the Three Immortals</description>
+        <Point><coordinates>121.4283,23.2283,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Tropic of Cancer marker</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 6 — crossed during coastal ride</description>
+        <Point><coordinates>121.4600,23.4667,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Baxian Caves</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 6 lunch stop</description>
+        <Point><coordinates>121.5033,23.5433,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Ruisui</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 6 overnight — Rift Valley, hot springs</description>
+        <Point><coordinates>121.3667,23.4983,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Fenglin</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 7 — famous dumpling restaurant</description>
+        <Point><coordinates>121.4467,23.7133,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Hualien City</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 7 overnight / Day 9 KOM start</description>
+        <Point><coordinates>121.6064,23.9769,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Liyu Lake</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 8 rest day loop — tectonic lake</description>
+        <Point><coordinates>121.5417,23.8983,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Taroko Gorge entrance</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 9 KOM — gorge begins here</description>
+        <Point><coordinates>121.6217,24.1583,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Tianxiang (Taroko midpoint)</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 9 — rest stop inside gorge</description>
+        <Point><coordinates>121.4867,24.1817,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Wuling Pass (3,275m)</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 9 KOM summit — highest point of tour</description>
+        <Point><coordinates>121.2833,24.3667,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Lishan village</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 9 overnight after KOM</description>
+        <Point><coordinates>121.2283,24.2583,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Kavalan Whisky Distillery</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 10 — finish point before hot springs</description>
+        <Point><coordinates>121.7950,24.7033,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Jiaoxi Hot Springs</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 10 overnight</description>
+        <Point><coordinates>121.7617,24.8267,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Jiufen Old Town</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 11 — Spirited Away hillside village</description>
+        <Point><coordinates>121.8417,25.1083,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Golden Waterfall (Jinguashi)</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 11 — acidic golden cascade from gold mine runoff</description>
+        <Point><coordinates>121.8550,25.1017,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Keelung</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 11 overnight</description>
+        <Point><coordinates>121.7381,25.1283,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Shifen Old Street</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 12 — sky lantern town</description>
+        <Point><coordinates>121.7783,25.0383,0</coordinates></Point></Placemark>
+
+      <Placemark><name>Shifen Waterfall</name><styleUrl>#waypointPin</styleUrl>
+        <description>Day 12 — Taiwan's widest waterfall</description>
+        <Point><coordinates>121.7800,25.0317,0</coordinates></Point></Placemark>
+
+    </Folder>
+
+    <!-- ==================== RIDING ROUTES ==================== -->
+    <Folder>
+      <name>Riding Routes</name>
+
+      <!-- DAY 2: Maokong Ride 55km / 673m -->
+      <Placemark>
+        <name>Day 2 — Maokong Ride (55km / 673m)</name>
+        <description>Taipei river path south to Jingmei, then climb to Maokong teahouse. Return via same path. Route uses Xindian River Cycleway and Maokong road (Zhinan Road Section 3).</description>
+        <styleUrl>#rideDay</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            121.5654,25.0330,0
+            121.5467,25.0150,0
+            121.5317,25.0017,0
+            121.5200,24.9917,0
+            121.5117,24.9817,0
+            121.5033,24.9733,0
+            121.4983,24.9683,0
+            121.5017,24.9617,0
+            121.5133,24.9583,0
+            121.5283,24.9583,0
+            121.5467,24.9617,0
+            121.5617,24.9633,0
+            121.5733,24.9667,0
+            121.5873,24.9694,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <!-- DAY 4: Kenting to Zhiben Hot Springs 100km / 1,432m -->
+      <Placemark>
+        <name>Day 4 — Kenting → Zhiben Hot Springs (100km / 1,432m)</name>
+        <description>Provincial Highway 26 north through Kenting National Park, coastal road past Gangziliao, climb over Gangkou ridge, descend to Daren coast, Highway 9 coastal section to Taimali, Dulan lunch stop, option to ride or transfer final 40km on Hwy 9 to Zhiben.</description>
+        <styleUrl>#rideDay</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            120.8018,21.9487,0
+            120.8183,21.9617,0
+            120.8383,21.9783,0
+            120.8583,22.0017,0
+            120.8717,22.0317,0
+            120.8850,22.0617,0
+            120.9017,22.0917,0
+            120.9217,22.1217,0
+            120.9517,22.1583,0
+            120.9817,22.1883,0
+            121.0117,22.2217,0
+            121.0317,22.2583,0
+            121.0483,22.2983,0
+            121.0683,22.3383,0
+            121.0883,22.3817,0
+            121.1083,22.4217,0
+            121.1283,22.4683,0
+            121.1483,22.5083,0
+            121.1617,22.5483,0
+            121.1717,22.5883,0
+            121.1753,22.6117,0
+            121.1753,22.7512,0
+            121.1217,22.7317,0
+            121.0717,22.7017,0
+            121.0417,22.6983,0
+            121.0203,22.6917,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <!-- DAY 5: Zhiben Hot Springs to Chenggong 75km / 558m -->
+      <Placemark>
+        <name>Day 5 — Zhiben Hot Springs → Chenggong (75km / 558m)</name>
+        <description>Highway 9 north from Zhiben to Taitung City, then Provincial Highway 11 coastal road north past Duoliang Station, Jialulan Cultural Park, through Chenggong. Flatter coastal ride with Pacific views throughout.</description>
+        <styleUrl>#rideDay</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            121.0203,22.6917,0
+            121.0583,22.7083,0
+            121.0817,22.7317,0
+            121.1131,22.7583,0
+            121.1383,22.7817,0
+            121.1583,22.7983,0
+            121.1750,22.8083,0
+            121.1812,22.8063,0
+            121.1917,22.8283,0
+            121.2050,22.8617,0
+            121.2183,22.9017,0
+            121.2383,22.9383,0
+            121.2617,22.9717,0
+            121.2883,23.0017,0
+            121.3183,23.0383,0
+            121.3483,23.0717,0
+            121.3683,23.1017,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <!-- DAY 6: Chenggong to Ruisui 74km / 923m -->
+      <Placemark>
+        <name>Day 6 — Chenggong → Ruisui (74km / 923m)</name>
+        <description>Highway 11 north along Pacific coast past Sanxiantai Dragon Bridge, Tropic of Cancer marker, Baxian Caves lunch stop at Changbin. Then turn inland on County Road 64 climbing 200m over Haian Ridge, descend west into Rift Valley to Ruisui on Highway 9.</description>
+        <styleUrl>#rideDay</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            121.3683,23.1017,0
+            121.3883,23.1383,0
+            121.4083,23.1750,0
+            121.4283,23.2283,0
+            121.4383,23.2683,0
+            121.4483,23.3083,0
+            121.4550,23.3483,0
+            121.4583,23.3883,0
+            121.4617,23.4283,0
+            121.4600,23.4667,0
+            121.4750,23.5017,0
+            121.5033,23.5433,0
+            121.5083,23.5650,0
+            121.4950,23.5817,0
+            121.4750,23.5883,0
+            121.4550,23.5783,0
+            121.4317,23.5617,0
+            121.4083,23.5450,0
+            121.3883,23.5283,0
+            121.3750,23.5117,0
+            121.3667,23.4983,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <!-- DAY 7: Ruisui to Hualien 77km / 740m -->
+      <Placemark>
+        <name>Day 7 — Ruisui → Hualien (77km / 740m)</name>
+        <description>Highway 9 north through East Rift Valley. Paddy fields and foothills, farming communities largely unchanged. Fenglin dumpling lunch stop. Optional detour east to Farglory Park and steep climb. Rejoin Hwy 9 into Hualien City.</description>
+        <styleUrl>#rideDay</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            121.3667,23.4983,0
+            121.3700,23.5317,0
+            121.3750,23.5617,0
+            121.3817,23.5983,0
+            121.3900,23.6383,0
+            121.3983,23.6750,0
+            121.4133,23.7017,0
+            121.4467,23.7133,0
+            121.4583,23.7383,0
+            121.4650,23.7683,0
+            121.4683,23.8017,0
+            121.4700,23.8317,0
+            121.4767,23.8617,0
+            121.4900,23.8883,0
+            121.5083,23.9117,0
+            121.5317,23.9383,0
+            121.5533,23.9583,0
+            121.5800,23.9717,0
+            121.6064,23.9769,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <!-- DAY 8: Liyu Lake rest day loop ~30km -->
+      <Placemark>
+        <name>Day 8 — Liyu Lake Rest Day (loop ~30km)</name>
+        <description>Easy loop around Liyu Lake from Hualien. Tectonic lake flanked by Central Mountain Range and Rift Valley. Spin the legs, explore local area.</description>
+        <styleUrl>#restDay</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            121.6064,23.9769,0
+            121.5700,23.9583,0
+            121.5417,23.9317,0
+            121.5283,23.9017,0
+            121.5283,23.8717,0
+            121.5383,23.8450,0
+            121.5417,23.8983,0
+            121.5500,23.9317,0
+            121.5650,23.9550,0
+            121.5883,23.9700,0
+            121.6064,23.9769,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <!-- DAY 9: KOM — Hualien to Wuling Pass then transfer to Lishan 83km / 4,230m -->
+      <Placemark>
+        <name>Day 9 — KOM: Hualien → Wuling Pass → Lishan (83km / 4,230m)</name>
+        <description>THE BIG ONE. Highway 8 (Central Cross-Island Highway) west from Hualien coast through Taroko Gorge. 65km of continuous climbing through the gorge to Tianxiang, then Route 14A final 18km and 1,000m to Wuling Pass at 3,275m. Transfer by vehicle to Lishan overnight.</description>
+        <styleUrl>#rideDay</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            121.6064,23.9769,0
+            121.6217,24.1583,0
+            121.6050,24.1683,0
+            121.5850,24.1750,0
+            121.5583,24.1817,0
+            121.5317,24.1867,0
+            121.5017,24.1883,0
+            121.4867,24.1817,0
+            121.4650,24.1783,0
+            121.4417,24.1817,0
+            121.4167,24.1883,0
+            121.3933,24.1983,0
+            121.3700,24.2083,0
+            121.3483,24.2183,0
+            121.3267,24.2317,0
+            121.3083,24.2417,0
+            121.2917,24.2483,0
+            121.2833,24.3667,0
+            121.2617,24.3317,0
+            121.2450,24.3050,0
+            121.2283,24.2583,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <!-- DAY 10: Lishan to Jiaoxi 121km / 1,620m -->
+      <Placemark>
+        <name>Day 10 — Lishan → Jiaoxi (121km / 1,620m)</name>
+        <description>Mostly descending day. Route 7 (Northern Cross-Island Highway) east from Lishan through Mingchi to Yilan plain. Two small climbs hidden in long descent. Finish at Kavalan Whisky Distillery, then Jiaoxi hot springs for the night.</description>
+        <styleUrl>#rideDay</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            121.2283,24.2583,0
+            121.2483,24.2817,0
+            121.2717,24.3017,0
+            121.3000,24.3150,0
+            121.3283,24.3233,0
+            121.3567,24.3283,0
+            121.3850,24.3317,0
+            121.4133,24.3317,0
+            121.4417,24.3283,0
+            121.4700,24.3217,0
+            121.4983,24.3117,0
+            121.5267,24.2983,0
+            121.5550,24.2817,0
+            121.5817,24.2617,0
+            121.6083,24.2383,0
+            121.6317,24.2133,0
+            121.6533,24.1867,0
+            121.6733,24.1583,0
+            121.6917,24.1300,0
+            121.7100,24.1000,0
+            121.7250,24.0683,0
+            121.7383,24.0367,0
+            121.7500,24.0050,0
+            121.7617,23.9733,0
+            121.7733,23.9433,0
+            121.7833,23.9117,0
+            121.7900,23.8783,0
+            121.7933,23.8450,0
+            121.7950,24.7033,0
+            121.7617,24.8267,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <!-- DAY 11: Jiaoxi to Keelung 84km / 1,079m -->
+      <Placemark>
+        <name>Day 11 — Jiaoxi → Keelung (84km / 1,079m)</name>
+        <description>North through Yilan County, climb over Caoling ridge via old tunnel trail or Highway 2, descend to coast at Fulong. Continue west along north coast Highway 2, detour up to Jiufen and Jinguashi for Golden Waterfall, descend to Keelung port.</description>
+        <styleUrl>#rideDay</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            121.7617,24.8267,0
+            121.7750,24.8583,0
+            121.7867,24.8883,0
+            121.7967,24.9183,0
+            121.8050,24.9483,0
+            121.8117,24.9783,0
+            121.8167,25.0083,0
+            121.8200,25.0383,0
+            121.8283,25.0667,0
+            121.8417,25.1083,0
+            121.8550,25.1017,0
+            121.8383,25.1133,0
+            121.8183,25.1200,0
+            121.7983,25.1233,0
+            121.7783,25.1250,0
+            121.7583,25.1267,0
+            121.7381,25.1283,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+      <!-- DAY 12: Keelung to Taipei 76km / 1,116m -->
+      <Placemark>
+        <name>Day 12 — Keelung → Taipei (76km / 1,116m)</name>
+        <description>Inland from Keelung through Ruifang to Shifen Old Street and Shifen Waterfall in the Pingxi Valley. Climb out via Pingxi to Xindian, then follow Xindian River Cycleway north along the river back into Taipei city centre.</description>
+        <styleUrl>#rideDay</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            121.7381,25.1283,0
+            121.7567,25.1133,0
+            121.7750,25.0983,0
+            121.7900,25.0717,0
+            121.7883,25.0483,0
+            121.7817,25.0383,0
+            121.7800,25.0317,0
+            121.7683,25.0217,0
+            121.7533,25.0117,0
+            121.7383,24.9983,0
+            121.7217,24.9850,0
+            121.7017,24.9717,0
+            121.6817,24.9583,0
+            121.6617,24.9467,0
+            121.6417,24.9383,0
+            121.6217,24.9333,0
+            121.6017,24.9317,0
+            121.5817,24.9350,0
+            121.5617,24.9400,0
+            121.5417,24.9467,0
+            121.5217,24.9567,0
+            121.5033,24.9683,0
+            121.5017,24.9817,0
+            121.5100,24.9933,0
+            121.5217,25.0050,0
+            121.5350,25.0167,0
+            121.5467,25.0283,0
+            121.5654,25.0330,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+    </Folder>
+
+    <!-- ==================== TRANSFER ROUTES ==================== -->
+    <Folder>
+      <name>Transfer Routes (non-riding)</name>
+
+      <Placemark>
+        <name>Day 3 — Transfer: Taipei → Kaohsiung → Kenting (HSR + road)</name>
+        <description>High-speed rail Taipei → Kaohsiung Zuoying (300km/h, ~1.5hrs), then road transfer south to Kenting (~90km). Bikes transported by support vehicle.</description>
+        <styleUrl>#transferDay</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            121.5654,25.0330,0
+            121.4583,24.8017,0
+            121.3133,24.1317,0
+            121.1667,23.4667,0
+            120.9833,22.7833,0
+            120.6583,22.4967,0
+            120.3017,22.5983,0
+            120.3300,22.3667,0
+            120.5500,22.1667,0
+            120.7500,21.9833,0
+            120.8018,21.9487,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+
+    </Folder>
+
+  </Document>
+</kml>
