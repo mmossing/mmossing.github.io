@@ -1,0 +1,382 @@
+N1-1
+Wufenshan
+61.8km
+length
+1090m
+elevation gain
+
+N1-2
+Wufenshan Buyanting loop
+54.2km
+length
+1326m
+elevation gain
+
+N2
+Fengguizui loop
+50.1km
+length
+740m
+elevation gain
+
+N3
+Pinglin tea route
+57.5km
+length
+1476m
+elevation gain
+
+N4
+Dongyanshan and Cihu statues
+109.1km
+length
+1252m
+elevation gain
+
+N5-1
+Maokong 1- alternative route
+47.2km
+length
+702m
+elevation gain
+
+N5-2
+Maokong 2- classic loop
+50.1km
+length
+715m
+elevation gain
+
+N6
+Thousand Island Lake
+71.8km
+length
+1065m
+elevation gain
+
+N7-1
+Lalashan
+120.8km
+length
+2320m
+elevation gain
+
+N7-2
+Lalashan 2 daytrip - Baling to Yilan
+79.5km
+length
+1134m
+elevation gain
+
+N8
+Datunshan
+49.1km
+length
+1461m
+elevation gain
+
+N9
+Wulai and Fushan
+75.9km
+length
+1071m
+elevation gain
+
+N10
+Buyanting
+56km
+length
+933m
+elevation gain
+
+N11
+The pigeon
+26.2km
+length
+439m
+elevation gain
+
+W1
+Yulao lookout
+91.3km
+length
+3347m
+elevation gain
+
+W2
+Guanwu forest recreation area
+81.6km
+length
+2206m
+elevation gain
+
+W3
+Fairy valley waterfall
+81.8km
+length
+1709m
+elevation gain
+
+W4
+Daxueshan
+94.6km
+length
+5320m ??
+elevation gain
+
+W5
+Sun Moon Lake
+30.2km
+length
+608m
+elevation gain
+
+W6
+Puli-Wuling
+94.8km
+length
+2931m
+elevation gain
+
+W7
+Tataka
+109.5km
+length
+2534m
+elevation gain
+
+W8
+Meishan 36 bends
+110.2km
+length
+2324m
+elevation gain
+
+W9
+Alishan
+78.7km
+length
+2576m
+elevation gain
+
+W10
+Dapu lake
+121km
+length
+2077m
+elevation gain
+
+E1
+Rift Valley
+183.6km
+length
+1800m
+elevation gain
+
+E2
+Yuanshan Valley
+48.9km
+length
+827m
+elevation gain
+
+E3
+Ruishui-Changbin loop
+101.3km
+length
+1406m
+elevation gain
+
+E4
+Hualien-Guanfu loop
+132.6km
+length
+1362m
+elevation gain
+
+E5
+Yilan-Ahuoa
+88.6km
+length
+1204m
+elevation gain
+
+E6
+Yilan-Lishan
+111.2km
+length
+2873m
+elevation gain
+
+E7
+Taroko-Wuling
+125km
+length
+5399m
+elevation gain
+
+E8
+Taipingshan
+119.2km
+length
+2703m
+elevation gain
+
+E9
+Old Caoling Tunnel
+93km
+length
+462m
+elevation gain
+
+E10
+Yilan Valley
+124.6km
+length
+1812m
+elevation gain
+
+S1-1
+Southern Crossroad West
+113.1km
+length
+1345m
+elevation gain
+
+S1-2
+Southern Crossroad East
+89.8km
+length
+2288m
+elevation gain
+
+S2
+Orchid Island loop
+34.9km
+length
+281m
+elevation gain
+
+S3
+Pingtung County Road 185
+83.8km
+length
+735m
+elevation gain
+
+S4
+kenting loop
+108.7km
+length
+1062m
+elevation gain
+
+S5
+Road 23 Fuli to Dulan
+59km
+length
+786m
+elevation gain
+
+S6
+Green Island
+18.6km
+length
+229m
+elevation gain
+
+S7
+Wutai Mountain Village
+75km
+length
+1400m
+elevation gain
+
+S8 **
+Dongshan Coffee Road
+63.6km
+length
+865m
+elevation gain
+
+S9
+Penghu loop
+113.6km
+length
+681m
+elevation gain
+
+S10
+Pingtung to Taitung Road 9
+158.6km
+length
+927m
+elevation gain
+
+X1
+X1 - Buddhas Hand
+133.5km
+length
+3140m
+elevation gain
+
+X2
+X2 - Coast to Coast
+169.3km
+length
+2325m
+elevation gain
+
+X3
+X3 - Little Taiwan
+251.9km
+length
+2430m
+elevation gain
+
+X4
+X4 – East Coast Highlights
+148.9km
+length
+1224m
+elevation gain
+
+X5
+X5 - North to South
+696km
+length
+9612m
+elevation gain
+
+X6 - Spring Cherry Blossoms
+70.3km
+length
+1112m
+elevation gain
+
+X7
+X7 - Summer falls
+75.1km
+length
+676m
+elevation gain
+
+X8
+X8 - Fall persommon
+32.6km
+length
+431m
+elevation gain
+
+X9
+X9 - winter Aowanda forest
+83.9km
+length
+1910m
+elevation gain
+
+
+
+** S8 This route has been updated! Please note that you can't board with a bicycle at Lingfenyin Station. Therefore this route has been changed, finishing at the closeby Longtian Station.
+
+

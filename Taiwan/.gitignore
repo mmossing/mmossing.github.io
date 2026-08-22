@@ -1,2 +1,6 @@
 # Raw route download archive (redundant with the extracted gpx_files_RATC26/ folders)
 gpx_files_RATC26/*.zip
+
+# Python bytecode
+__pycache__/
+*.pyc

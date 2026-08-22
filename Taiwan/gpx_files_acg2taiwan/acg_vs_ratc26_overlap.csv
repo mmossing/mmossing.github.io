@@ -1,0 +1,55 @@
+Route ID,Name,Region,Length_km,Overlap_pct,Overlap_km,Verdict,Overlapping_RATC26_days
+W7,Tataka,W,143.4,99.7,142.9,duplicate,05-07_Nantou / Day 7 (58%); 05-07_Nantou / Day 6 (37%); 01-05_Spine_Western_Hills / Day 4 (4%)
+X4,East Coast Highlights,X,148.3,91.1,135.2,duplicate,13-14_South_East / Day 14 (47%); 15-17_Hualien_and_Taroko / Day 15A (37%); 15-17_Hualien_and_Taroko / Day 15B (7%)
+S4,kenting loop,S,107.7,73.4,79.1,duplicate,11-12_Taiwan_Tail / Day 12 (41%); 11-12_Taiwan_Tail / Day 11 (32%)
+E6,Yilan Lishan,E,109.5,67.4,73.9,duplicate,01-04_Spine_High_Mountains / Day 3 (41%); 01-04_Spine_High_Mountains / Day 2 (27%)
+S3,Pingtung County Road 185,S,83.6,65.7,54.9,duplicate,08-10_South_West / Day 10 (52%); 11-12_Taiwan_Tail / Day 11 (13%)
+E9,Old Caoling Tunnel,E,92.6,59.4,55.0,partial,18-20_North_East / Day 18 (59%)
+W6,Puli Wuling,W,111.3,59.4,66.1,partial,01-04_Spine_High_Mountains / Day 4 (58%)
+N7-1,Lalashan,N,137.0,59.3,81.2,partial,01-04_Spine_High_Mountains / Day 1 (58%)
+X5,North to South,X,685.9,59.3,407.1,partial,01-04_Spine_High_Mountains / Day 2 (10%); 13-14_South_East / Day 13 (10%); 01-04_Spine_High_Mountains / Day 1 (7%); 01-04_Spine_High_Mountains / Day 3 (6%)
+E5,Yilan Ahuoa,E,87.6,57.0,49.9,partial,15-17_Hualien_and_Taroko / Day 17 (57%)
+S10,Pingtung to Taitung Road 9,S,158.0,54.7,86.4,partial,13-14_South_East / Day 13 (32%); 11-12_Taiwan_Tail / Day 11 (12%); 11-12_Taiwan_Tail / Day 12 (11%)
+W9,Alishan,W,77.5,54.3,42.1,partial,08-10_South_West / Day 8 (49%); 01-05_Spine_Western_Hills / Day 5 (5%)
+E7,Taroko Wuling,E,123.6,54.1,66.9,partial,01-04_Spine_High_Mountains / Day 4 (38%); 15-17_Hualien_and_Taroko / Day 16 (16%)
+E4,Hualien Guanfu loop,E,131.4,51.7,68.0,partial,15-17_Hualien_and_Taroko / Day 15A (39%); 15-17_Hualien_and_Taroko / Day 15B (12%)
+N7-2,Lalashan 2 daytrip Baling to Yilan,N,77.2,49.2,38.0,partial,01-04_Spine_High_Mountains / Day 2 (49%)
+X2,Coast to Coast,X,166.3,46.9,78.0,partial,01-04_Spine_High_Mountains / Day 2 (23%); 01-04_Spine_High_Mountains / Day 1 (20%)
+X9,winter Aowanda forest,X,86.2,46.5,40.1,partial,05-07_Nantou / Day 5 (46%)
+N10,Buyanting,N,54.9,40.8,22.4,partial,18-20_North_East / Day 18 (29%); 18-20_North_East / Day 19 (12%)
+N1-2,Wufenshan Buyanting loop,N,55.5,35.3,19.6,partial,18-20_North_East / Day 18 (28%); 18-20_North_East / Day 19 (8%)
+W10,Dapu lake,W,119.3,33.4,39.8,partial,08-10_South_West / Day 9 (25%); 08-10_South_West / Day 8 (9%)
+E10,Yilan Valley,E,126.2,33.0,41.7,partial,01-04_Spine_High_Mountains / Day 2 (33%)
+W5,Sun Moon Lake,W,29.5,30.0,8.8,partial,01-05_Spine_Western_Hills / Day 4 (28%)
+E3,Ruishui Changbin loop,E,100.0,29.1,29.1,partial,13-14_South_East / Day 14 (29%)
+W3,Fairy valley waterfall,W,86.9,26.6,23.1,partial,01-05_Spine_Western_Hills / Day 2A (13%); 01-05_Spine_Western_Hills / Day 2B (12%)
+X3,Little Taiwan,X,249.4,24.7,61.7,partial,01-05_Spine_Western_Hills / Day 1 (13%); 01-05_Spine_Western_Hills / Day 2A (5%); 01-05_Spine_Western_Hills / Day 2B (4%)
+S5,Road 23 Fuli to Dulan,S,58.1,23.9,13.9,partial,13-14_South_East / Day 14 (23%)
+N4,Dongyanshan and Cihu statues,N,110.3,17.6,19.4,touches,01-05_Spine_Western_Hills / Day 1 (11%); 01-04_Spine_High_Mountains / Day 1 (7%)
+W8,Meishan 36 bends,W,107.2,15.3,16.4,touches,01-05_Spine_Western_Hills / Day 5 (15%)
+S1-1,Southern Crossroad West,S,117.3,11.1,13.1,touches,08-10_South_West / Day 10 (10%)
+W4,Daxueshan,W,116.8,8.5,10.0,touches,01-05_Spine_Western_Hills / Day 2B (5%)
+X1,Buddhas Hand,X,130.5,7.1,9.3,touches,18-20_North_East / Day 19+20 (5%)
+W1,Yulao lookout,W,102.7,6.0,6.2,touches,01-05_Spine_Western_Hills / Day 1 (6%)
+E1,Rift Valley,E,181.8,4.4,8.0,new ground,
+X6,Spring Cherry Blossoms,X,68.8,3.1,2.1,new ground,
+E8,Taipingshan,E,142.3,2.8,4.0,new ground,
+S7,Wutai Mountain Village,S,86.5,1.8,1.6,new ground,
+W2,Guanwu forest recreation area,W,107.5,0.9,1.0,new ground,
+E2,Yuanshan Valley,E,53.4,0.0,0.0,new ground,
+N11,The pigeon,N,25.4,0.0,0.0,new ground,
+N1-1,Wufenshan,N,63.0,0.0,0.0,new ground,
+N2,Fengguizui loop,N,48.9,0.0,0.0,new ground,
+N3,Pinglin tea route,N,57.5,0.0,0.0,new ground,
+N5-1,Maokong 1 alternative route,N,46.1,0.0,0.0,new ground,
+N5-2,Maokong 2 classic loop,N,48.7,0.0,0.0,new ground,
+N6,Thousand Island Lake,N,70.7,0.0,0.0,new ground,
+N8,Datunshan,N,48.7,0.0,0.0,new ground,
+N9,Wulai and Fushan,N,83.5,0.0,0.0,new ground,
+S1-2,Southern Crossroad East,S,114.2,0.0,0.0,new ground,
+S2,Orchid Island loop,S,34.8,0.0,0.0,new ground,
+S6,Green Island,S,18.3,0.0,0.0,new ground,
+S8,Dongshan Coffee Road,S,66.8,0.0,0.0,new ground,
+S9,Penghu loop,S,113.4,0.0,0.0,new ground,
+X7,Summer falls,X,80.6,0.0,0.0,new ground,
+X8,Fall persommon,X,32.9,0.0,0.0,new ground,

@@ -1,0 +1,55 @@
+Route ID,Name,Region,Distance_km,Elevation_gain_m,Shape,GPX_file,GPX_points,GPX_distance_km,GPX_gain_m,Elev_min_m,Elev_max_m,Notes
+N1-1,Wufenshan,North,61.8,1090.0,point-to-point,N1_1_Wufenshan.gpx,2534,65.0,1064,10,731,
+N1-2,Wufenshan Buyanting loop,North,54.2,1326.0,loop,N1_2_Wufenshan_Buyanting_loop.gpx,2258,57.3,1295,35,730,
+N2,Fengguizui loop,North,50.1,740.0,loop,N2_Fengguizui_loop.gpx,1583,50.1,693,0,627,
+N3,Pinglin tea route,North,57.5,1476.0,loop,N3_Pinglin_tea_route.gpx,2638,59.9,1514,95,631,
+N4,Dongyanshan and Cihu statues,North,109.1,1252.0,loop,N4_Dongyanshan_and_Cihu_statues.gpx,3327,112.2,1232,0,887,
+N5-1,Maokong 1- alternative route,North,47.2,702.0,loop,N5_1_Maokong_1_alternative_route.gpx,1626,47.4,659,6,349,
+N5-2,Maokong 2- classic loop,North,50.1,715.0,loop,N5_2_Maokong_2_classic_loop.gpx,1782,50.1,663,0,350,
+N6,Thousand Island Lake,North,71.8,1065.0,loop,N6_Thousand_Island_Lake.gpx,2538,72.4,1073,1,571,
+N7-1,Lalashan,North,120.8,2320.0,out-and-back,N7_1_Lalashan.gpx,5494,140.6,2745,42,1575,GPX track is 1.16x the published distance (out-and-back) - check which leg the published figure covers
+N7-2,Lalashan 2 daytrip - Baling to Yilan,North,79.5,1134.0,point-to-point,N7_2_Lalashan_2_daytrip_Baling_to_Yilan.gpx,3010,79.5,1055,8,1252,
+N8,Datunshan,North,49.1,1461.0,point-to-point,N8_Datunshan.gpx,2076,50.5,1437,7,1085,
+N9,Wulai and Fushan,North,75.9,1071.0,out-and-back,N9_Wulai_and_Fushan.gpx,2810,84.9,1217,0,442,GPX track is 1.12x the published distance (out-and-back) - check which leg the published figure covers
+N10,Buyanting,North,56.0,933.0,point-to-point,N10_Buyanting.gpx,1974,56.0,886,2,528,
+N11,The pigeon,North,26.2,439.0,loop,N11_The_pigeon.gpx,1310,26.2,425,6,397,
+W1,Yulao lookout,West,91.3,3347.0,out-and-back,W1_Yulao_lookout.gpx,3005,104.8,4444,29,1512,GPX track is 1.15x the published distance (out-and-back) - check which leg the published figure covers
+W2,Guanwu forest recreation area,West,81.6,2206.0,out-and-back,W2_Guanwu_forest_recreation_area.gpx,4636,110.7,2302,121,2108,GPX track is 1.36x the published distance (out-and-back) - check which leg the published figure covers
+W3,Fairy valley waterfall,West,81.8,1709.0,point-to-point,W3_Fairy_valley_waterfall.gpx,2698,88.3,1706,7,773,
+W4,Daxueshan,West,94.6,5320.0,out-and-back,W4_Daxueshan.gpx,4276,119.6,7854,209,2306,published gain flagged '??' in source; GPX track is 1.26x the published distance (out-and-back) - check which leg the published figure covers
+W5,Sun Moon Lake,West,30.2,608.0,loop,W5_Sun_Moon_Lake.gpx,1337,30.4,573,641,862,
+W6,Puli-Wuling,West,94.8,2931.0,out-and-back,W6_Puli_Wuling.gpx,4095,113.5,3131,445,3285,GPX track is 1.20x the published distance (out-and-back) - check which leg the published figure covers
+W7,Tataka,West,109.5,2534.0,out-and-back,W7_Tataka.gpx,4271,144.8,2612,270,2617,GPX track is 1.32x the published distance (out-and-back) - check which leg the published figure covers
+W8,Meishan 36 bends,West,110.2,2324.0,loop,W8_Meishan_36_bends.gpx,4283,110.3,2263,31,1128,
+W9,Alishan,West,78.7,2576.0,point-to-point,W9_Alishan.gpx,2777,78.7,2537,32,2213,
+W10,Dapu lake,West,121.0,2077.0,loop,W10_Dapu_lake.gpx,3940,121.2,1992,68,923,
+E1,Rift Valley,East,183.6,1800.0,point-to-point,E1_Rift_Valley.gpx,3693,183.7,1668,2,455,
+E2,Yuanshan Valley,East,48.9,827.0,out-and-back,E2_Yuanshan_Valley.gpx,1827,54.5,854,2,586,GPX track is 1.11x the published distance (out-and-back) - check which leg the published figure covers
+E3,Ruishui-Changbin loop,East,101.3,1406.0,loop,E3_Ruishui_Changbin_loop.gpx,2440,101.3,1331,6,445,
+E4,Hualien-Guanfu loop,East,132.6,1362.0,loop,E4_Hualien_Guanfu_loop.gpx,2813,132.7,1266,4,309,
+E5,Yilan-Ahuoa,East,88.6,1204.0,point-to-point,E5_Yilan_Ahuoa.gpx,2563,88.7,1165,0,387,
+E6,Yilan-Lishan,East,111.2,2873.0,point-to-point,E6_Yilan_Lishan.gpx,5283,111.2,2848,8,2006,
+E7,Taroko-Wuling,East,125.0,5399.0,point-to-point,E7_Taroko_Wuling.gpx,4621,126.8,5303,29,3267,
+E8,Taipingshan,East,119.2,2703.0,out-and-back,E8_Taipingshan.gpx,5657,146.4,3018,9,2126,GPX track is 1.23x the published distance (out-and-back) - check which leg the published figure covers
+E9,Old Caoling Tunnel,East,93.0,462.0,loop,E9_Old_Caoling_Tunnel.gpx,3609,93.1,567,-1,224,
+E10,Yilan Valley,East,124.6,1812.0,loop,E10_Yilan_Valley.gpx,6199,129.2,1783,3,1233,
+S1-1,Southern Crossroad West,South,113.1,1345.0,out-and-back,S1_1_Southern_Crossroad_West.gpx,2703,118.1,1507,22,904,
+S1-2,Southern Crossroad East,South,89.8,2288.0,out-and-back,S1_2_Southern_Crossroad_East.gpx,3935,116.2,2451,270,2309,GPX track is 1.29x the published distance (out-and-back) - check which leg the published figure covers
+S2,Orchid Island loop,South,34.9,281.0,loop,S2_Orchid_Island_loop.gpx,734,34.9,254,6,70,
+S3,Pingtung County Road 185,South,83.8,735.0,point-to-point,S3_Pingtung_County_Road_185.gpx,910,83.8,658,6,291,
+S4,kenting loop,South,108.7,1062.0,loop,S4_kenting_loop.gpx,2848,108.9,988,6,298,
+S5,Road 23 Fuli to Dulan,South,59.0,786.0,point-to-point,S5_Road_23_Fuli_to_Dulan.gpx,2009,59.0,745,15,642,
+S6,Green Island,South,18.6,229.0,loop,S6_Green_Island.gpx,537,18.6,208,5,126,
+S7,Wutai Mountain Village,South,75.0,1400.0,out-and-back,S7_Wutai_Mountain_Village.gpx,2684,88.3,1645,19,1054,GPX track is 1.18x the published distance (out-and-back) - check which leg the published figure covers
+S8,Dongshan Coffee Road,South,63.6,865.0,point-to-point,S8_Dongshan_Coffee_Road.gpx,2179,67.7,1005,20,686,"see footnote; S8  This route has been updated! Please note that you can't board with a bicycle at Lingfenyin Station. Therefore this route has been changed, finishing at the closeby Longtian Station."
+S9,Penghu loop,South,113.6,681.0,loop,S9_Penghu_loop.gpx,2034,114.2,646,-4,61,
+S10,Pingtung to Taitung Road 9,South,158.6,927.0,point-to-point,S10_Pingtung_to_Taitung_Road_9.gpx,2662,158.6,870,6,461,
+X1,Buddhas Hand,Cross-island,133.5,3140.0,loop,X1_Buddhas_Hand.gpx,4304,133.6,3129,0,851,
+X2,Coast to Coast,Cross-island,169.3,2325.0,point-to-point,X2_Coast_to_Coast.gpx,8021,169.3,2272,0,1234,
+X3,Little Taiwan,Cross-island,251.9,2430.0,loop,X3_Little_Taiwan.gpx,15136,251.9,2343,0,769,
+X4,East Coast Highlights,Cross-island,148.9,1224.0,point-to-point,X4_East_Coast_Highlights.gpx,5655,148.9,1153,4,231,
+X5,North to South,Cross-island,696.0,9612.0,point-to-point,X5_North_to_South.gpx,20592,696.0,9265,0,2593,
+X6,Spring Cherry Blossoms,Cross-island,70.3,1112.0,loop,X6_Spring_Cherry_Blossoms.gpx,2220,70.4,1063,2,839,
+X7,Summer falls,Cross-island,75.1,676.0,out-and-back,X7_Summer_falls.gpx,2578,81.8,787,10,300,
+X8,Fall persommon,Cross-island,32.6,431.0,loop,X8_Fall_persommon.gpx,1036,33.5,434,27,301,
+X9,winter Aowanda forest,Cross-island,83.9,1910.0,loop,X9_winter_Aowanda_forest_.gpx,3165,88.2,1889,441,1249,
